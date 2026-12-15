@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2fd3c0"/>
+      <stop offset=".45" stop-color="#9fd8a6"/>
+      <stop offset=".62" stop-color="#f3a05b"/>
+    </linearGradient>
+    <clipPath id="h"><path d="M44 3 Q50 0 56 3 L94 22 Q100 25 100 32 L100 68 Q100 75 94 78 L56 97 Q50 100 44 97 L6 78 Q0 75 0 68 L0 32 Q0 25 6 22 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#h)">
+    <rect width="100" height="100" fill="url(#sky)"/>
+    <path d="M0 64 C30 56 60 60 100 54 L100 100 L0 100 Z" fill="#2fd3c0"/>
+    <path d="M0 76 C35 66 65 70 100 72 L100 100 L0 100 Z" fill="#1a93b8"/>
+    <path d="M0 64 C30 56 60 60 100 54 M0 76 C35 66 65 70 100 72 M30 100 C50 84 70 80 100 80" fill="none" stroke="#0c1524" stroke-width="2.5"/>
+    <path d="M50 38 V60 M30 42 L44 50 V60 M70 42 L56 50 V60" fill="none" stroke="#0c1524" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#0c1524" stroke-width="2.5" stroke-linejoin="round">
+      <g transform="translate(39 14)"><path d="M11 0 L22 6 L11 12 L0 6 Z" fill="#8fe3d8"/><path d="M0 6 L11 12 V24 L0 18 Z" fill="#3fb8c9"/><path d="M22 6 L11 12 V24 L22 18 Z" fill="#1f8fae"/></g>
+      <g transform="translate(17 26)"><path d="M11 0 L22 6 L11 12 L0 6 Z" fill="#8fe3d8"/><path d="M0 6 L11 12 V24 L0 18 Z" fill="#3fb8c9"/><path d="M22 6 L11 12 V24 L22 18 Z" fill="#1f8fae"/></g>
+      <g transform="translate(61 26)"><path d="M11 0 L22 6 L11 12 L0 6 Z" fill="#8fe3d8"/><path d="M0 6 L11 12 V24 L0 18 Z" fill="#3fb8c9"/><path d="M22 6 L11 12 V24 L22 18 Z" fill="#1f8fae"/></g>
+    </g>
+  </g>
+</svg>
