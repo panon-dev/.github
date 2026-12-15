@@ -2,7 +2,7 @@
 
 <h1 align="center">Panon</h1>
 
-<p align="center"><strong>An opinionated Go framework for business software.</strong></p>
+<p align="center"><strong>Modules today. Services tomorrow. Same code.</strong><br>An opinionated Go framework for business software.</p>
 
 You write your system as modules, one for each area of the business: orders, catalog, invoicing. In Panon each module is a **service** with a typed contract, and modules talk to each other only through those contracts. A service never knows where another one runs, so the same code runs as one process on your laptop or spread across a cluster in production. Which services a process runs is one setting.
 
